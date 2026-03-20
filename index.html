@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-900 text-white">
+    <main class="grid grid-cols-3">
+        <div class="col-span-1 flex">
+            <div class="rounded border border-gray-300 shadow-sm dark:border-gray-600">
+                <table class="divide-y-2 divide-gray-200 dark:divide-gray-700">
+                    <thead class="">
+                        <tr class="*:font-medium *:text-gray-900 dark:*:text-white">
+                            <th class="px-3 py-2 whitespace-nowrap">Id</th>
+                            <th class="px-3 py-2 whitespace-nowrap">Name</th>
+                            <th class="px-3 py-2 whitespace-nowrap">
+                                <div class="flex justify-center">
+                                    <div class="grid">
+                                        <select id="filterBy" name="filterBy" autocomplete="filterBy-name"
+                                            class="col-start-1 row-start-1 w-full appearance-none rounded-md bg-white/5 py-1.5 pr-8 pl-3 text-base text-white outline-1 -outline-offset-1 outline-white/10 *:bg-gray-800 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6">
+                                            <option>Roles</option>
+                                        </select>
+                                        <svg viewBox="0 0 16 16" fill="currentColor" data-slot="icon" aria-hidden="true"
+                                            class="pointer-events-none col-start-1 row-start-1 mr-2 size-5 self-center justify-self-end text-gray-400 sm:size-4">
+                                            <path
+                                                d="M4.22 6.22a.75.75 0 0 1 1.06 0L8 8.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 7.28a.75.75 0 0 1 0-1.06Z"
+                                                clip-rule="evenodd" fill-rule="evenodd" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </th>
+                            <th class="px-3 py-2 whitespace-nowrap">Salary</th>
+                            <th class="px-3 py-2 whitespace-nowrap">Active</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200 dark:divide-gray-700" id="tbody"></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="col-span-2">
+            <canvas id="myChart"></canvas>
+        </div>
+    </main>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="./formularioFilter.js"></script>
+<script src="./charts.js"></script>
+
+</html>
